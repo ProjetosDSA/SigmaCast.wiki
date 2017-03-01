@@ -1,0 +1,1 @@
+![](http://peassaba.cptec.inpe.br/sigma/dsaimg/logo-sigma.png)
