@@ -1,4 +1,4 @@
-![](http://peassaba.cptec.inpe.br/sigma/dsaimg/logo-projeto.jpg)
+![](http://peassaba.cptec.inpe.br/sigma/dsaimg/banner-projeto.jpg)
 
 ***
 _**SigmaCast-**_ Um Sistema de Monitoramento e Previsão de Curto Prazo baseado em Produtos de  Sensoriamento Remoto
