@@ -1,5 +1,13 @@
+![](http://pituna.cptec.inpe.br/sigmacast/img/projeto/banner-projeto.jpg)
+
 ***
-  _**Instalação do Programa CMCS para configuração do receptor**_
+_**SigmaCast-**_ A short run monitoring and forecasting system based on remote sensing products
+
+_**GeonetCast-**_ Low cost system for receiving and analyzing environmental data
+
+***
+ _**Abstract:**_
+ >  Instalação do Programa CMCS para configuração do receptor**_
 
 > Para o acesso as configurações do receptor Novra S300D, o programa CMCS deverá ser instalado. Para instalação copie e descompacte o arquivo “CMCS300-2.1.10.tar.gz” fornecido junto ao pacote de instalações descompactando em /dados/web/Downloads. Veja o exemplo nas figuras abaixo: 
 
