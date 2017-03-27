@@ -52,27 +52,26 @@ FIGURA -ESTRUTURA DE DISCO
 
  > Softwares necessários
 
-•	Postgre SQL;
-•	Java;
-•	Tomcat;
-•	Apache;
-•	Fazzt Kencast;
-•	Gdal(NetCDF,HDF,GRIB,GEOTIFF)
+ - Postgre SQL;
+ - Java;
+ - Tomcat;
+ - Apache;
+ - Fazzt Kencast;
+ - Gdal(NetCDF,HDF,GRIB,GEOTIFF)
 
  > Softwares adicionais
 
-•	Filezilla;
-•	Firefox;
-•	System-Config-LVM;
+ - Filezilla;
+ - Firefox;
+ - System-Config-LVM;
 
  > Instalação Utilizando o Módulo Desktop 
 
    Para a instalação utilizando o módulo desktop é necessário realizar os procedimentos:
 
-•	Instalar o sistema operacional e atualização, com a opção desktop;
-•	Desabilitar iptables;
-•	Alterar o arquivo config, salvar e reiniciar, conforme a figura abaixo:
-
+ - Instalar o sistema operacional e atualização, com a opção desktop;
+ - Desabilitar iptables;
+ - Alterar o arquivo config, salvar e reiniciar, conforme a figura abaixo:
 
 FIGURA-PROCEDIMENTOS DE INSTALÇÃO MÓDULO DESKTOP
 
@@ -80,15 +79,13 @@ Obs: Para edição dos arquivos de configuração, poderá usar os editores Gedi
 
    Edite o arquivo “sysctl.conf” localizado em /etc e adicione ao final do arquivo as seguintes linhas, salve e saia do editor, conforme a figura abaixo:
 
-
 FIGURA-EDITANDO O ARQUIVO SYSCTL.CONF
 
  > Para placas ETHERNET
 
    Instale o repositório ELREPO, importando a chave pública, conforme a figura abaixo:
 
-
-FIGURA -REPOSITORIO ELREPO
+FIGURA - REPOSITORIO ELREPO
 
 
    As Informações detalhadas do GPG key usado pelo ELRepo Project,  serão encontradas em: https://www.elrepo.org/tiki/key (external link). Se o sistema Secure Boot estiver habilitado, para mais informações, acessar a página SecureBootKey.
