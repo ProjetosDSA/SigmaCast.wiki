@@ -15,15 +15,15 @@
 
 FIGURA- CONFIGURAÇÃO DO RECEPTOR COM A INTERFACE ETH1
 
+>Escolha a interface “eth1” e clique em “Edit”
 
-Escolha a interface “eth1” e clique em “Edit”
 Coloque um IP da mesma rede 192.168.0.xxx, menos o 11 que é o IP do receptor. Veja uma configuração exemplo abaixo. 
 O gateway poderá ser qualquer IP do mesmo range até mesmo o da mesma interface. 
 
 FIGURA- DEFININDO O GATEWAY PARA A INTERFACE ETH1
 
 
- - Configuração do Receptor Novra - S300D
+> Configuração do Receptor Novra - S300D
 
 Conecte o receptor na placa já configurada, conecte o cabo da antena e ligue-o na tomada, a luz vermelha, “Power” e a azul “Lock” do meio deverão ascender.  Entre no programa CMCS, uma vez já na interface CMCS o entre no receptor através do IP do mesmo, veja na figura abaixo:
 
@@ -38,19 +38,19 @@ FIGURA-VERIFICANDO AS CONFIGURAÇÕES DA INTERFACE PARA RECEPÇÃO DO SATÉLITE
 É possível mudar qualquer parâmetro acima, para isso siga instruções do manual do Novra S300D “CMCS300User Manual_V1.0.4.pdf” disponibilizados junto aos pacotes de instalações.
 
 
- -  Instalação Física
+ > Instalação Física
 
 Para instalação física é necessário o equipamento receptor, compatível com o padrão ETHERNET, e um sistema operacional CentOS 6 – X86_64, compatível com as configurações do hardware escolhido.
 
- - Sistema Operacional 
+ > Sistema Operacional 
 
 Para instalação do sistema operacional, recomendamos algumas configurações necessárias para o funcionamento do SigmaCAST. Mostrado na figura abaixo.
 
- - Estrutura de Disco 
+ > Estrutura de Disco 
 
 FIGURA -ESTRUTURA DE DISCO
 
- - Softwares necessários
+ > Softwares necessários
 
 •	Postgre SQL;
 •	Java;
@@ -59,13 +59,13 @@ FIGURA -ESTRUTURA DE DISCO
 •	Fazzt Kencast;
 •	Gdal(NetCDF,HDF,GRIB,GEOTIFF)
 
- - Softwares adicionais
+ > Softwares adicionais
 
 •	Filezilla;
 •	Firefox;
 •	System-Config-LVM;
 
- - Instalação Utilizando o Módulo Desktop 
+ > Instalação Utilizando o Módulo Desktop 
 
    Para a instalação utilizando o módulo desktop é necessário realizar os procedimentos:
 
@@ -83,7 +83,7 @@ Obs: Para edição dos arquivos de configuração, poderá usar os editores Gedi
 
 FIGURA-EDITANDO O ARQUIVO SYSCTL.CONF
 
- - Para placas ETHERNET
+ > Para placas ETHERNET
 
    Instale o repositório ELREPO, importando a chave pública, conforme a figura abaixo:
 
