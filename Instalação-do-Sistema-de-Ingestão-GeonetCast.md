@@ -31,7 +31,7 @@ FIGURA- CONFIGURAÇÃO DO RECEPTOR COM A INTERFACE ETH1
 > ###### FIGURA- ENTRAR NO PROGRAMA CMCS COM IP
 
 
-Coloque a senha padrão “Novra_S2”. Para visualizar o resultado, utilizamos o comando “show satélite” que mostra as configurações da interface para a recepção do satélite. Veja na figura abaixo:
+>> #### Coloque a senha padrão “Novra_S2”. Para visualizar o resultado, utilizamos o comando “show satélite” que mostra as configurações da interface para a recepção do satélite. Veja na figura abaixo:
 
 > ###### FIGURA-VERIFICANDO AS CONFIGURAÇÕES DA INTERFACE PARA RECEPÇÃO DO SATÉLITE
 
