@@ -2,16 +2,10 @@
   _**Instalação do Programa CMCS para configuração do receptor**_
 
  > Para o acesso as configurações do receptor Novra S300D, o programa CMCS deverá ser instalado. Para instalação copie e descompacte o arquivo “CMCS300-2.1.10.tar.gz” fornecido junto ao pacote de instalações descompactando em /dados/web/Downloads. Veja o exemplo nas figuras abaixo: 
-***
-> FIGURA-DESCOMPACTAÇÃO DO ARQUIVO DE CONFIGURAÇÃO DO RECEPTOR***
-
-Como administrador instale o programa:
-
-FIGURA-INSTALAÇÃO DO ARQUIVO DE CONFIGURAÇÃO DO RECEPTOR
-
-
+ FIGURA-DESCOMPACTAÇÃO DO ARQUIVO DE CONFIGURAÇÃO DO RECEPTOR***
+   Como administrador instale o programa:
+ FIGURA-INSTALAÇÃO DO ARQUIVO DE CONFIGURAÇÃO DO RECEPTOR
  - Configuração de rede para o receptor Novra S300D
-
 Para o funcionamento do receptor Novra S300D será necessário uma interface de rede configurada para recepção do sinal na mesma faixa de IP do receptor. A configuração do fabricante para o receptor é 192.168.0.11. Iremos configurar a interface eth1 para receber os dados do receptor. No canto superior direito, clique com o botão direito do mouse no ícone de  redes e escolha “Edit Connection” como na figura a seguir:
 
 
