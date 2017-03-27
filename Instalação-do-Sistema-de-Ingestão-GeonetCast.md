@@ -149,10 +149,10 @@ FIGURA-INSTALAÇÃO DOS APLICATIVOS DVB UTILS
 
 FIGURA-INSTALAÇÃO MIRROR
 
-	Links Relacionados, conforme figura abaixo
+Links Relacionados, conforme figura abaixo
 
-(http://www.alblas.demon.nl/wsat/software/eumetcast_linux.html)
-(http://linuxtv.org/wiki/index.php/W_scan)
+http://www.alblas.demon.nl/wsat/software/eumetcast_linux.html
+http://linuxtv.org/wiki/index.php/W_scan
 
 
 FIGURA LINKS RELACIONADOS
