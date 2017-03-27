@@ -1,5 +1,5 @@
 ***
-_**Instalação do Programa CMCS para configuração do receptor
+Instalação do Programa CMCS para configuração do receptor
 
 ***
  _**Abstract:**_
